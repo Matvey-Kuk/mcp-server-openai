@@ -1,4 +1,5 @@
 # OpenAI MCP Server
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/pierrebrunelle/mcp-server-openai)](https://archestra.ai/mcp-catalog/pierrebrunelle__mcp-server-openai)
 
 Query OpenAI models directly from Claude using MCP protocol.
 
